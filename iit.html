@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Témoignage d'IMEN Mabrouk sur son expérience à l'International Institute of Technology">
+  <title>Témoignage IIT | IMEN Mabrouk</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/iit.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* Styles spécifiques pour la vidéo en arrière-plan */
+    .iit-hero {
+      position: relative;
+      height: 80vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5));
+      z-index: 2;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      max-width: 800px;
+      padding: 2rem;
+    }
+
+    /* Contrôles de la vidéo */
+    .video-controls-hero {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      z-index: 4;
+      display: flex;
+      gap: 10px;
+    }
+
+    .video-control-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      color: white;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      backdrop-filter: blur(5px);
+      transition: all 0.3s ease;
+    }
+
+    .video-control-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: scale(1.1);
+    }
+
+    .video-mute-btn {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      z-index: 4;
+    }
+
+    /* Indicateur de chargement */
+    .video-loading {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 3;
+      color: white;
+      font-size: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .spinner {
+      width: 40px;
+      height: 40px;
+      border: 4px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      border-top-color: white;
+      animation: spin 1s ease-in-out infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- En-tête et navigation -->
+<header>
+  <div class="header-content">
+    <div class="profile-header">
+      <img src="img/487418884_4002120103381050_4883456869630114747_n.jpg" alt="Photo d'IMEN Mabrouk" class="profile-photo">
+      <div class="header-text">
+        <h1>IMEN Mabrouk</h1>
+        <p class="subtitle">Élève Ingénieure en Informatique - IIT</p>
+      </div>
+    </div>
+
+    <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="manifestations.html">Manifestations</a></li>
+        <li><a href="matieres.html">Matières</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quizz.html">Quizz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="iit.html" class="active">Témoignage IIT</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Bannière Hero avec vidéo en arrière-plan -->
+  <section class="iit-hero">
+    <!-- Vidéo en arrière-plan -->
+    <video class="hero-video" autoplay muted loop playsinline id="hero-video">
+      <source src="https://iit.tn/wp-content/uploads/2024/s4.mp4" type="video/mp4">
+      Votre navigateur ne supporte pas la vidéo.
+    </video>
+
+    <!-- Overlay sombre -->
+    <div class="hero-overlay"></div>
+
+    <!-- Indicateur de chargement -->
+    <div class="video-loading" id="video-loading">
+      <div class="spinner"></div>
+      <p>Chargement de la vidéo...</p>
+    </div>
+
+    <!-- Contenu principal -->
+    <div class="hero-content">
+      <div class="iit-logo">
+        <i class="fas fa-university"></i>
+      </div>
+      <h1 class="hero-title">International Institute of Technology</h1>
+      <p class="hero-subtitle">Mon parcours d'élève ingénieure en informatique</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <i class="fas fa-calendar-alt"></i>
+          <span>Depuis 2025</span>
+        </div>
+        <div class="stat">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Cycle Ingénieur</span>
+        </div>
+        <div class="stat">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Sfax, Tunisie</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contrôles vidéo -->
+    <div class="video-controls-hero">
+      <button class="video-control-btn" id="play-hero-btn" title="Lecture">
+        <i class="fas fa-play"></i>
+      </button>
+      <button class="video-control-btn" id="pause-hero-btn" title="Pause">
+        <i class="fas fa-pause"></i>
+      </button>
+    </div>
+
+    <button class="video-control-btn video-mute-btn" id="mute-hero-btn" title="Activer/désactiver le son">
+      <i class="fas fa-volume-up"></i>
+    </button>
+  </section>
+
+  <!-- Introduction -->
+  <section class="intro-section">
+    <div class="container">
+      <div class="section-header">
+        <h2><span class="highlight">Mon Témoignage</span> sur l'IIT</h2>
+        <p class="section-subtitle">Découvrez mon expérience au sein de cette prestigieuse institution</p>
+      </div>
+
+      <div class="intro-card">
+        <div class="intro-content">
+          <h3>Pourquoi l'IIT ?</h3>
+          <p>
+            Après l'obtention de ma licence en Big Data et Analyse de Données, j'ai choisi de poursuivre mon parcours
+            à l'International Institute of Technology pour sa réputation d'excellence, son approche pédagogique innovante
+            et son ouverture internationale.
+          </p>
+          <p>
+            L'IIT représente pour moi l'opportunité de me spécialiser en ingénierie informatique tout en développant
+            une vision globale des technologies émergentes et des défis du monde numérique.
+          </p>
+        </div>
+        <div class="intro-image">
+          <img src="img/iit.jpg" alt="Campus universitaire">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Points forts de l'IIT -->
+  <section class="strengths-section">
+    <div class="container">
+      <h2 class="section-title">Ce qui fait la force de l'IIT</h2>
+
+      <div class="strengths-grid">
+        <div class="strength-card">
+          <div class="strength-icon">
+            <i class="fas fa-chalkboard-teacher"></i>
+          </div>
+          <h3>Corps professoral d'excellence</h3>
+          <p>Des enseignants-chercheurs reconnus internationalement et accessibles aux étudiants.</p>
+        </div>
+
+        <div class="strength-card">
+          <div class="strength-icon">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Infrastructures modernes</h3>
+          <p>Laboratoires équipés des dernières technologies et environnements de travail optimaux.</p>
+        </div>
+
+        <div class="strength-card">
+          <div class="strength-icon">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <h3>Partenariats industriels</h3>
+          <p>Collaborations étroites avec les entreprises leaders du secteur technologique.</p>
+        </div>
+
+        <div class="strength-card">
+          <div class="strength-icon">
+            <i class="fas fa-globe-americas"></i>
+          </div>
+          <h3>Ouverture internationale</h3>
+          <p>Programmes d'échange, doubles diplômes et environnement multiculturel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mon parcours à l'IIT -->
+  <section class="journey-section">
+    <div class="container">
+      <h2 class="section-title">Mon parcours académique à l'IIT</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">2025 - Présent</div>
+          <div class="timeline-content">
+            <h3>Cycle Ingénieur en Informatique</h3>
+            <p class="timeline-subtitle">1ère année - Parcours Génie Logiciel et Systèmes d'Information</p>
+            <ul>
+              <li><i class="fas fa-check"></i> Algorithmique avancée et structures de données</li>
+              <li><i class="fas fa-check"></i> Conception et développement logiciel</li>
+              <li><i class="fas fa-check"></i> Bases de données avancées</li>
+              <li><i class="fas fa-check"></i> Intelligence Artificielle et Machine Learning</li>
+              <li><i class="fas fa-check"></i> Sécurité informatique</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2025</div>
+          <div class="timeline-content">
+            <h3>Admission à l'IIT</h3>
+            <p class="timeline-subtitle">Sélection sur concours et dossier académique</p>
+            <p>Admission directe en cycle ingénieur suite à l'obtention de ma licence avec mention.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projets réalisés -->
+  <section class="projects-section">
+    <div class="container">
+      <h2 class="section-title">Projets académiques réalisés</h2>
+      <p class="section-subtitle">Quelques réalisations concrètes durant mon cursus à l'IIT</p>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">
+            <i class="fas fa-database"></i>
+          </div>
+          <div class="project-content">
+            <h3>Système de recommandation intelligent</h3>
+            <p>Développement d'un système de recommandation basé sur du machine learning pour une plateforme e-commerce.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Flask</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <div class="project-content">
+            <h3>Application mobile de gestion</h3>
+            <p>Conception et développement d'une application mobile cross-platform pour la gestion de projets académiques.</p>
+            <div class="project-tech">
+              <span class="tech-tag">React Native</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="project-content">
+            <h3>Tableau de bord analytique</h3>
+            <p>Création d'un tableau de bord interactif pour la visualisation et l'analyse de données en temps réel.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">Azure</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vie étudiante -->
+  <section class="campus-life-section">
+    <div class="container">
+      <h2 class="section-title">La vie étudiante à l'IIT</h2>
+
+      <div class="campus-grid">
+        <div class="campus-card">
+          <div class="campus-image">
+            <img src="img/club.jpg" alt="Clubs étudiants">
+          </div>
+          <div class="campus-content">
+            <h3>Clubs et associations</h3>
+            <p>Une vie associative riche avec des clubs techniques, culturels et sportifs qui favorisent l'épanouissement personnel.</p>
+            <ul>
+              <li><i class="fas fa-robot"></i> Club Robotique</li>
+              <li><i class="fas fa-code"></i> Club Développement</li>
+              <li><i class="fas fa-chart-bar"></i> Club Data Science</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="campus-card">
+          <div class="campus-image">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Événements académiques">
+          </div>
+          <div class="campus-content">
+            <h3>Événements académiques</h3>
+            <p>Conférences, workshops et compétitions qui permettent d'élargir nos horizons et de réseauter.</p>
+            <ul>
+              <li><i class="fas fa-microphone"></i> Conférences tech</li>
+              <li><i class="fas fa-trophy"></i> Hackathons</li>
+              <li><i class="fas fa-network-wired"></i> Job fairs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Défis et apprentissages -->
+  <section class="challenges-section">
+    <div class="container">
+      <h2 class="section-title">Défis et apprentissages</h2>
+
+      <div class="challenges-content">
+        <div class="challenge-card">
+          <div class="challenge-header">
+            <i class="fas fa-bullseye"></i>
+            <h3>Les défis rencontrés</h3>
+          </div>
+          <div class="challenge-body">
+            <ul>
+              <li>Adaptation au rythme intensif du cycle ingénieur</li>
+              <li>Gestion de projets complexes en équipe</li>
+              <li>Maîtrise des nouvelles technologies et frameworks</li>
+              <li>Équilibre entre vie académique et personnelle</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="challenge-card">
+          <div class="challenge-header">
+            <i class="fas fa-lightbulb"></i>
+            <h3>Les compétences acquises</h3>
+          </div>
+          <div class="challenge-body">
+            <ul>
+              <li>Pensée analytique et résolution de problèmes complexes</li>
+              <li>Travail en équipe et gestion de projet agile</li>
+              <li>Communication technique et présentation</li>
+              <li>Auto-apprentissage et veille technologique</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="challenge-card">
+          <div class="challenge-header">
+            <i class="fas fa-rocket"></i>
+            <h3>Perspectives futures</h3>
+          </div>
+          <div class="challenge-body">
+            <ul>
+              <li>Spécialisation en Intelligence Artificielle</li>
+              <li>Stage international en entreprise</li>
+              <li>Projet de fin d'études innovant</li>
+              <li>Carrière dans la tech à impact social</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Témoignage personnel -->
+  <section class="testimonial-section">
+    <div class="container">
+      <div class="testimonial-card">
+        <div class="testimonial-quote">
+          <i class="fas fa-quote-left"></i>
+          <blockquote>
+            L'IIT m'a offert bien plus qu'une formation technique d'excellence. C'est un environnement qui cultive
+            l'innovation, encourage la prise d'initiative et prépare véritablement à devenir des ingénieurs
+            responsables, capables de relever les défis technologiques de demain.
+
+            <p class="author">- IMEN Mabrouk</p>
+            <p class="role">Élève Ingénieure en Informatique, IIT</p>
+          </blockquote>
+        </div>
+
+        <div class="testimonial-image">
+          <img src="img/487418884_4002120103381050_4883456869630114747_n.jpg" alt="IMEN Mabrouk">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galerie IIT -->
+  <section class="gallery-section">
+    <div class="container">
+      <h2 class="section-title">Galerie IIT</h2>
+      <p class="section-subtitle">Quelques moments capturés durant mon parcours</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="img/iit.jpg" alt="Campus IIT">
+          <div class="gallery-caption">Le campus de l'IIT</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Laboratoire informatique">
+          <div class="gallery-caption">Laboratoires équipés</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Travail en groupe">
+          <div class="gallery-caption">Travaux pratiques en équipe</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Présentation de projet">
+          <div class="gallery-caption">Présentation de projet</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>En savoir plus sur l'IIT</h2>
+        <p>Découvrez les formations, les admissions et la vie sur le campus</p>
+        <div class="cta-buttons">
+          <a href="https://www.iit.tn/" target="_blank" class="btn-primary">
+            <i class="fas fa-external-link-alt"></i> Site officiel de l'IIT
+          </a>
+          <a href="contact.html" class="btn-secondary">
+            <i class="fas fa-envelope"></i> Me contacter pour plus d'infos
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo">
+      <i class="fas fa-graduation-cap"></i>
+      <span>IIT - International Institute of Technology</span>
+    </div>
+    <p>&copy; 2025 IMEN Mabrouk. Tous droits réservés.</p>
+    <p class="footer-note">Témoignage personnel sur mon parcours académique</p>
+  </div>
+</footer>
+
+<!-- JavaScript pour la vidéo en arrière-plan -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const video = document.getElementById('hero-video');
+    const playBtn = document.getElementById('play-hero-btn');
+    const pauseBtn = document.getElementById('pause-hero-btn');
+    const muteBtn = document.getElementById('mute-hero-btn');
+    const videoLoading = document.getElementById('video-loading');
+
+    if (!video) return;
+
+    // Cacher l'indicateur de chargement quand la vidéo est prête
+    video.addEventListener('loadeddata', function() {
+      if (videoLoading) {
+        videoLoading.style.display = 'none';
+      }
+    });
+
+    // Gestion des erreurs de vidéo
+    video.addEventListener('error', function(e) {
+      console.error('Erreur de chargement de la vidéo:', e);
+      if (videoLoading) {
+        videoLoading.innerHTML = `
+        <i class="fas fa-exclamation-triangle" style="font-size: 2rem;"></i>
+        <p>La vidéo n'a pas pu être chargée</p>
+        <p style="font-size: 0.9rem; opacity: 0.8;">Utilisation de l'image de fond alternative</p>
+      `;
+      }
+
+      // Fallback : utiliser une image de fond si la vidéo échoue
+      document.querySelector('.iit-hero').style.backgroundImage = 'url("img/iit.jpg")';
+      document.querySelector('.iit-hero').style.backgroundSize = 'cover';
+      document.querySelector('.iit-hero').style.backgroundPosition = 'center';
+      video.style.display = 'none';
+    });
+
+    // Contrôles de lecture
+    if (playBtn) {
+      playBtn.addEventListener('click', function() {
+        video.play();
+        this.style.display = 'none';
+        if (pauseBtn) pauseBtn.style.display = 'flex';
+      });
+    }
+
+    if (pauseBtn) {
+      pauseBtn.addEventListener('click', function() {
+        video.pause();
+        this.style.display = 'none';
+        if (playBtn) playBtn.style.display = 'flex';
+      });
+
+      // Cacher le bouton pause au départ (car vidéo en autoplay)
+      pauseBtn.style.display = 'none';
+    }
+
+    // Contrôle du son
+    if (muteBtn) {
+      muteBtn.addEventListener('click', function() {
+        if (video.muted) {
+          video.muted = false;
+          this.innerHTML = '<i class="fas fa-volume-up"></i>';
+          this.title = 'Couper le son';
+        } else {
+          video.muted = true;
+          this.innerHTML = '<i class="fas fa-volume-mute"></i>';
+          this.title = 'Activer le son';
+        }
+      });
+    }
+
+    // Gestion automatique des boutons play/pause
+    video.addEventListener('play', function() {
+      if (playBtn) playBtn.style.display = 'none';
+      if (pauseBtn) pauseBtn.style.display = 'flex';
+    });
+
+    video.addEventListener('pause', function() {
+      if (playBtn) playBtn.style.display = 'flex';
+      if (pauseBtn) pauseBtn.style.display = 'none';
+    });
+
+    // Optimisation pour mobile : désactiver l'autoplay sur certains appareils
+    if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+      video.autoplay = false;
+      video.load();
+
+      if (videoLoading) {
+        videoLoading.innerHTML = `
+        <div class="spinner"></div>
+        <p>Appuyez pour charger la vidéo</p>
+        <button onclick="loadVideo()" style="
+          background: white;
+          color: #333;
+          border: none;
+          padding: 10px 20px;
+          border-radius: 25px;
+          margin-top: 10px;
+          cursor: pointer;
+          font-weight: bold;
+        ">
+          <i class="fas fa-play"></i> Charger la vidéo
+        </button>
+      `;
+      }
+    }
+
+    // Fonction pour charger la vidéo manuellement
+    window.loadVideo = function() {
+      video.autoplay = true;
+      video.load();
+      video.play().catch(e => {
+        console.log('Auto-play bloqué:', e);
+        if (videoLoading) {
+          videoLoading.innerHTML = `
+          <i class="fas fa-play-circle" style="font-size: 2rem;"></i>
+          <p>Appuyez sur le bouton play pour démarrer</p>
+        `;
+        }
+      });
+    };
+
+    // Pause la vidéo quand l'utilisateur quitte la page
+    document.addEventListener('visibilitychange', function() {
+      if (document.hidden) {
+        video.pause();
+      } else {
+        // Ne pas reprendre automatiquement pour économiser la batterie
+      }
+    });
+  });
+</script>
+
+<!-- JavaScript pour animations -->
+<script src="js/iit.js"></script>
+</body>
+</html>

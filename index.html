@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site personnel d'IMEN Mabrouk - Élève ingénieure en informatique à l'IIT">
+  <title>IMEN Mabrouk - Portfolio | Data Science & Développement</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Typing Animation Library -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+
+<!-- En-tête avec titre et menu -->
+<header>
+  <div class="header-content">
+    <div class="profile-header">
+      <img src="img/487418884_4002120103381050_4883456869630114747_n.jpg" alt="Photo d'IMEN Mabrouk" class="profile-photo">
+      <div class="header-text">
+        <h1>IMEN Mabrouk</h1>
+        <p class="subtitle" id="typing-subtitle"></p>
+      </div>
+    </div>
+
+    <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="index.html" class="active"><i class="fas fa-home"></i> Accueil</a></li>
+        <li><a href="parcours.html"><i class="fas fa-graduation-cap"></i> Parcours</a></li>
+        <li><a href="competences.html"><i class="fas fa-code"></i> Compétences</a></li>
+        <li><a href="stages.html"><i class="fas fa-briefcase"></i> Stages</a></li>
+        <li><a href="manifestations.html"><i class="fas fa-calendar-alt"></i> Manifestations</a></li>
+        <li><a href="matieres.html"><i class="fas fa-book"></i> Matières</a></li>
+        <li><a href="passions.html"><i class="fas fa-heart"></i> Passions</a></li>
+        <li><a href="quizz.html"><i class="fas fa-brain"></i> Quizz</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        <li><a href="iit.html"><i class="fas fa-university"></i> IIT</a></li>
+      </ul>
+    </nav>
+
+    <!-- Bouton menu mobile -->
+    <button class="mobile-menu-btn" id="mobile-menu-btn">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section avec particules -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="welcome-text">
+          <span class="hello">Bonjour !</span>
+          <h2>Je suis <span class="highlight-name">IMEN Mabrouk</span></h2>
+          <div class="typing-container">
+            <span class="typing-text" id="typing-text"></span>
+            <span class="cursor">|</span>
+          </div>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#biographie" class="btn-primary btn-hero">
+            <i class="fas fa-user"></i> Découvrir mon profil
+          </a>
+          <a href="contact.html" class="btn-secondary btn-hero">
+            <i class="fas fa-paper-plane"></i> Me contacter
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="image-container">
+          <img src="img/c3a889c1-1e2c-4e5a-bc76-bfcd729768c1.jpg" alt="IMEN Mabrouk" class="main-photo">
+          <div class="image-frame"></div>
+          <div class="image-dots"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats en temps réel -->
+    <div class="real-time-stats">
+      <div class="stat-item">
+        <i class="fas fa-code"></i>
+        <div class="stat-content">
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-label">Projets réalisés</span>
+        </div>
+      </div>
+      <div class="stat-item">
+        <i class="fas fa-graduation-cap"></i>
+        <div class="stat-content">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">Années d'études</span>
+        </div>
+      </div>
+      <div class="stat-item">
+        <i class="fas fa-language"></i>
+        <div class="stat-content">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">Langues</span>
+        </div>
+      </div>
+      <div class="stat-item">
+        <i class="fas fa-certificate"></i>
+        <div class="stat-content">
+          <span class="stat-number" data-target="8">0</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <i class="fas fa-chevron-down"></i>
+      <span>Défiler</span>
+    </div>
+  </section>
+
+  <!-- Section Biographie avec animation -->
+  <section id="biographie" class="animated-section">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <i class="fas fa-star"></i> À propos de moi
+        <span class="title-line"></span>
+      </h2>
+
+      <div class="bio-container">
+        <div class="bio-photo reveal-left">
+          <div class="photo-card">
+            <img src="img/c3a889c1-1e2c-4e5a-bc76-bfcd729768c1.jpg" alt="IMEN Mabrouk" class="bio-image">
+            <div class="photo-overlay">
+              <div class="overlay-content">
+                <h3>IMEN Mabrouk</h3>
+                <p>Élève Ingénieure en Informatique</p>
+                <div class="photo-stats">
+                  <div class="photo-stat">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Tunis, Tunisie</span>
+                  </div>
+                  <div class="photo-stat">
+                    <i class="fas fa-calendar"></i>
+                    <span>2021 - Présent</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Badges compétences -->
+          <div class="skill-badges">
+            <div class="badge" data-skill="python">
+              <i class="fab fa-python"></i>
+              <span>Python</span>
+            </div>
+            <div class="badge" data-skill="database">
+              <i class="fas fa-database"></i>
+              <span>SQL</span>
+            </div>
+            <div class="badge" data-skill="js">
+              <i class="fab fa-js"></i>
+              <span>JavaScript</span>
+            </div>
+            <div class="badge" data-skill="ai">
+              <i class="fas fa-brain"></i>
+              <span>IA/ML</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bio-content reveal-right">
+          <div class="bio-header">
+            <h3>Bienvenue sur mon portfolio !</h3>
+            <div class="bio-status">
+              <span class="status-indicator"></span>
+              <span class="status-text">Disponible pour des opportunités</span>
+            </div>
+          </div>
+
+          <article class="bio-article">
+            <p class="intro-text">
+              <i class="fas fa-quote-left"></i>
+              Passionnée par l'innovation technologique et l'impact de la data dans la prise de décision,
+              je m'investis dans des projets concrets mêlant développement logiciel et analyse intelligente.
+              <i class="fas fa-quote-right"></i>
+            </p>
+
+            <div class="bio-details">
+              <div class="detail-item">
+                <i class="fas fa-rocket"></i>
+                <div>
+                  <h4>Mon parcours</h4>
+                  <p>De la Licence en Big Data au Cycle Ingénieur à l'IIT, mon parcours est axé sur l'excellence académique et l'innovation technologique.</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <i class="fas fa-bullseye"></i>
+                <div>
+                  <h4>Mes objectifs</h4>
+                  <p>Devenir une experte en Data Science et Intelligence Artificielle, contribuant à des projets à fort impact social et économique.</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <i class="fas fa-handshake"></i>
+                <div>
+                  <h4>Mes valeurs</h4>
+                  <p>Rigueur, innovation, collaboration et éthique sont les piliers de mon approche professionnelle.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="personal-info">
+              <h4><i class="fas fa-info-circle"></i> Informations personnelles</h4>
+              <div class="info-grid">
+                <div class="info-item">
+                  <i class="fas fa-graduation-cap"></i>
+                  <div>
+                    <strong>Formation</strong>
+                    <span>Cycle Ingénieur en Informatique - IIT</span>
+                  </div>
+                </div>
+                <div class="info-item">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <div>
+                    <strong>Localisation</strong>
+                    <span>Tunis, Tunisie</span>
+                  </div>
+                </div>
+                <div class="info-item">
+                  <i class="fas fa-envelope"></i>
+                  <div>
+                    <strong>Email</strong>
+                    <span>imabrouk0@gmail.com</span>
+                  </div>
+                </div>
+                <div class="info-item">
+                  <i class="fas fa-language"></i>
+                  <div>
+                    <strong>Langues</strong>
+                    <span>Arabe, Français, Anglais</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Téléchargement CV -->
+          <div class="cv-download">
+            <a href="#" class="btn-download-cv" id="download-cv">
+              <i class="fas fa-download"></i>
+              <span>Télécharger mon CV</span>
+              <div class="download-progress"></div>
+            </a>
+            <div class="cv-info">
+              <i class="fas fa-file-pdf"></i>
+              <span>CV_IMEN_MABROUK.pdf (2.1 MB)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Réseaux sociaux interactifs -->
+  <section id="social" class="animated-section">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <i class="fas fa-network-wired"></i> Connectons-nous !
+        <span class="title-line"></span>
+      </h2>
+
+      <div class="social-container">
+        <div class="social-intro reveal-left">
+          <h3>Restons en contact</h3>
+          <p>Je suis active sur plusieurs plateformes professionnelles. N'hésitez pas à me contacter pour discuter de projets, opportunités ou simplement échanger sur la tech !</p>
+
+          <div class="social-stats">
+            <div class="social-stat">
+              <i class="fas fa-users"></i>
+              <div>
+                <span class="stat-value">500+</span>
+                <span class="stat-label">Connexions</span>
+              </div>
+            </div>
+            <div class="social-stat">
+              <i class="fas fa-calendar-check"></i>
+              <div>
+                <span class="stat-value">Disponible</span>
+                <span class="stat-label">Pour échanger</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-icons-container reveal-right">
+          <div class="social-platforms">
+            <a href="https://www.linkedin.com/in/imen-mabrouk-2b7a0623a/" target="_blank" class="social-card linkedin" data-social="linkedin">
+              <div class="social-icon">
+                <i class="fab fa-linkedin"></i>
+              </div>
+              <div class="social-info">
+                <h3>LinkedIn</h3>
+                <p>Profil professionnel</p>
+                <span class="social-status">
+                  <i class="fas fa-circle"></i> Actif
+                </span>
+              </div>
+              <div class="social-hover">
+                <i class="fas fa-external-link-alt"></i>
+                <span>Visiter mon profil</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/imenmbk" target="_blank" class="social-card github" data-social="github">
+              <div class="social-icon">
+                <i class="fab fa-github"></i>
+              </div>
+              <div class="social-info">
+                <h3>GitHub</h3>
+                <p>Projets & Code</p>
+                <span class="social-status">
+                  <i class="fas fa-code-branch"></i> 15 repos
+                </span>
+              </div>
+              <div class="social-hover">
+                <i class="fas fa-external-link-alt"></i>
+                <span>Voir mes projets</span>
+              </div>
+            </a>
+
+            <a href="https://twitter.com/imen_mabrouk" target="_blank" class="social-card twitter" data-social="twitter">
+              <div class="social-icon">
+                <i class="fab fa-twitter"></i>
+              </div>
+              <div class="social-info">
+                <h3>Twitter</h3>
+                <p>Veille technologique</p>
+                <span class="social-status">
+                  <i class="fas fa-feather-alt"></i> Tech tweets
+                </span>
+              </div>
+              <div class="social-hover">
+                <i class="fas fa-external-link-alt"></i>
+                <span>Me suivre</span>
+              </div>
+            </a>
+
+            <a href="https://www.facebook.com/imenimenimenmabrouk/" target="_blank" class="social-card facebook" data-social="facebook">
+              <div class="social-icon">
+                <i class="fab fa-facebook"></i>
+              </div>
+              <div class="social-info">
+                <h3>Facebook</h3>
+                <p>Réseau personnel</p>
+                <span class="social-status">
+                  <i class="fas fa-users"></i> Communauté
+                </span>
+              </div>
+              <div class="social-hover">
+                <i class="fas fa-external-link-alt"></i>
+                <span>Me rejoindre</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- QR Code pour mobile -->
+          <div class="social-qr">
+            <div class="qr-container">
+              <div class="qr-code">
+                <!-- Placeholder pour QR code -->
+                <div class="qr-placeholder">
+                  <i class="fas fa-qrcode"></i>
+                </div>
+              </div>
+              <p>Scannez pour me contacter</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Galerie interactive -->
+  <section id="galerie" class="animated-section">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <i class="fas fa-images"></i> Mon univers en images
+        <span class="title-line"></span>
+      </h2>
+
+      <div class="gallery-controls">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">
+            <i class="fas fa-th"></i> Tout
+          </button>
+          <button class="filter-btn" data-filter="academique">
+            <i class="fas fa-graduation-cap"></i> Académique
+          </button>
+          <button class="filter-btn" data-filter="projets">
+            <i class="fas fa-code"></i> Projets
+          </button>
+          <button class="filter-btn" data-filter="evenements">
+            <i class="fas fa-calendar-alt"></i> Événements
+          </button>
+        </div>
+
+        <div class="gallery-options">
+          <button class="view-btn" id="grid-view">
+            <i class="fas fa-th-large"></i>
+          </button>
+          <button class="view-btn active" id="masonry-view">
+            <i class="fas fa-th"></i>
+          </button>
+          <button class="view-btn" id="carousel-view">
+            <i class="fas fa-images"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="gallery-container" id="gallery-container">
+        <!-- Galerie Masonry par défaut -->
+        <div class="gallery-masonry active">
+          <div class="masonry-grid">
+            <div class="gallery-item" data-category="academique">
+              <div class="gallery-card">
+                <img src="img/IMEN en conférence.png" alt="IMEN en conférence" class="gallery-img">
+                <div class="gallery-overlay">
+                  <div class="overlay-content">
+                    <h3>Conférence Big Data</h3>
+                    <p>Participation active à une conférence internationale sur les tendances du Big Data</p>
+                    <div class="gallery-tags">
+                      <span class="tag">Académique</span>
+                      <span class="tag">Conférence</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="gallery-info">
+                  <p>Conférence internationale sur le Big Data</p>
+                  <span class="gallery-date">2024</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="gallery-item" data-category="projets">
+              <div class="gallery-card">
+                <img src="img/IMEN travaillant sur un projet.png" alt="IMEN travaillant sur un projet" class="gallery-img">
+                <div class="gallery-overlay">
+                  <div class="overlay-content">
+                    <h3>Projet Data Science</h3>
+                    <p>Développement d'un système de recommandation intelligent</p>
+                    <div class="gallery-tags">
+                      <span class="tag">Projet</span>
+                      <span class="tag">Machine Learning</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="gallery-info">
+                  <p>Travail sur projet d'analyse de données</p>
+                  <span class="gallery-date">2024</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="gallery-item" data-category="academique">
+              <div class="gallery-card">
+                <img src="img/IMEN en groupe d'étude.png" alt="IMEN en groupe d'étude" class="gallery-img">
+                <div class="gallery-overlay">
+                  <div class="overlay-content">
+                    <h3>Équipe d'étude</h3>
+                    <p>Session collaborative de travail en groupe à l'IIT</p>
+                    <div class="gallery-tags">
+                      <span class="tag">Académique</span>
+                      <span class="tag">Collaboration</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="gallery-info">
+                  <p>Session d'étude avec mes collègues</p>
+                  <span class="gallery-date">2024</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+        <!-- Galerie Carousel (cachée par défaut) -->
+        <div class="gallery-carousel">
+          <div class="carousel-container">
+            <div class="carousel-slide active">
+              <img src="img/IMEN en conférence.png" alt="Conférence">
+              <div class="carousel-caption">
+                <h3>Conférence Big Data</h3>
+                <p>2024 - Échange avec des experts internationaux</p>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <img src="img/IMEN travaillant sur un projet.png" alt="Projet">
+              <div class="carousel-caption">
+                <h3>Projet Data Science</h3>
+                <p>2024 - Développement algorithmique</p>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <img src="img/IMEN en groupe d'étude.png" alt="Étude">
+              <div class="carousel-caption">
+                <h3>Travail d'équipe</h3>
+                <p>2024 - Collaboration académique</p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-prev">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="carousel-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <button class="carousel-next">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lightbox Modal -->
+      <div class="lightbox-modal" id="lightbox-modal">
+        <div class="lightbox-content">
+          <button class="lightbox-close">
+            <i class="fas fa-times"></i>
+          </button>
+          <div class="lightbox-image-container">
+            <img src="" alt="" class="lightbox-image">
+          </div>
+          <div class="lightbox-info">
+            <h3 class="lightbox-title"></h3>
+            <p class="lightbox-description"></p>
+            <div class="lightbox-tags"></div>
+          </div>
+          <div class="lightbox-nav">
+            <button class="lightbox-prev">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="lightbox-next">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Section Dernières activités -->
+  <section class="activities-section animated-section">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <i class="fas fa-bolt"></i> Dernières activités
+        <span class="title-line"></span>
+      </h2>
+
+      <div class="activities-timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">Aujourd'hui</div>
+          <div class="timeline-content">
+            <div class="activity-card">
+              <div class="activity-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <div class="activity-details">
+                <h3>Nouveau projet GitHub</h3>
+                <p>Ajout d'un nouveau repository: "Data Visualization Dashboard"</p>
+                <span class="activity-time">Il y a 2 heures</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Cette semaine</div>
+          <div class="timeline-content">
+            <div class="activity-card">
+              <div class="activity-icon">
+                <i class="fas fa-book"></i>
+              </div>
+              <div class="activity-details">
+                <h3>Certification obtenue</h3>
+                <p>Certification Google Data Analytics complétée avec succès</p>
+                <span class="activity-time">Il y a 3 jours</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Ce mois</div>
+          <div class="timeline-content">
+            <div class="activity-card">
+              <div class="activity-icon">
+                <i class="fas fa-users"></i>
+              </div>
+              <div class="activity-details">
+                <h3>Nouvelle connexion</h3>
+                <p>50+ nouvelles connexions LinkedIn dans le domaine de la Data Science</p>
+                <span class="activity-time">Il y a 2 semaines</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-card">
+        <div class="cta-content">
+          <h2>Prêt à collaborer ?</h2>
+          <p>Discutons de vos projets, échangeons sur la tech, ou explorons des opportunités ensemble.</p>
+
+          <div class="cta-buttons">
+            <a href="contact.html" class="btn-cta-primary">
+              <i class="fas fa-envelope"></i> Me contacter
+            </a>
+            <a href="quizz.html" class="btn-cta-secondary">
+              <i class="fas fa-brain"></i> Tester le Quizz
+            </a>
+          </div>
+        </div>
+
+        <div class="cta-illustration">
+          <div class="illustration-container">
+            <i class="fas fa-rocket"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer amélioré -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <i class="fas fa-laptop-code"></i>
+          <span>IM</span>
+        </div>
+        <p>Innovation, Data & Développement</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/imen-mabrouk-2b7a0623a/" target="_blank">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/imenmbk" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://twitter.com/imen_mabrouk" target="_blank">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact rapide</h3>
+        <p><i class="fas fa-envelope"></i> imabrouk0@gmail.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Tunis, Tunisie</p>
+        <p><i class="fas fa-graduation-cap"></i> IIT - Cycle Ingénieur</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 IMEN Mabrouk. Tous droits réservés.</p>
+      <p class="footer-note">Développé avec <i class="fas fa-heart"></i> et du code</p>
+
+      <!-- Compteur de visiteurs -->
+      <div class="visitor-counter">
+        <i class="fas fa-eye"></i>
+        <span id="visitor-count">1</span> visiteurs
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manifestations scientifiques et événements auxquels IMEN Mabrouk a participé">
+  <title>IMEN Mabrouk - Manifestations Scientifiques</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- En-tête et navigation -->
+<header>
+  <div class="header-content">
+    <div class="profile-header">
+      <img src="img/487418884_4002120103381050_4883456869630114747_n.jpg" alt="Photo d'IMEN Mabrouk" class="profile-photo">
+      <div class="header-text">
+        <h1>IMEN Mabrouk</h1>
+        <p class="subtitle">Manifestations Scientifiques et Événements</p>
+      </div>
+    </div>
+
+    <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="manifestations.html" class="active">Manifestations</a></li>
+        <li><a href="matieres.html">Matières</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quizz.html">Quizz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="iit.html">Témoignage IIT</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Introduction -->
+  <section id="intro-manifestations">
+    <h2><i class="fas fa-microscope"></i> Mon Engagement Scientifique</h2>
+    <p class="intro-text">
+      Passionnée par l'innovation et le partage de connaissances, je participe activement
+      à diverses manifestations scientifiques, journées de formation et événements technologiques.
+      Ces expériences enrichissantes me permettent d'élargir mes horizons, de rencontrer des experts
+      et de rester à jour avec les dernières avancées dans mon domaine.
+    </p>
+    <div class="stats-manifestations">
+      <div class="stat-manifestation">
+        <div class="stat-number">8+</div>
+        <div class="stat-label">Événements participés</div>
+      </div>
+      <div class="stat-manifestation">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Conférences majeures</div>
+      </div>
+      <div class="stat-manifestation">
+        <div class="stat-number">5</div>
+        <div class="stat-label">Ateliers pratiques</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filtres par catégorie -->
+  <section id="filtres-manifestations">
+    <h2><i class="fas fa-filter"></i> Catégories d'événements</h2>
+    <div class="filtres-container">
+      <button class="filtre-btn active" data-categorie="tous">Tous les événements</button>
+      <button class="filtre-btn" data-categorie="conference">Conférences</button>
+      <button class="filtre-btn" data-categorie="formation">Formations</button>
+      <button class="filtre-btn" data-categorie="atelier">Ateliers</button>
+      <button class="filtre-btn" data-categorie="hackathon">Hackathons</button>
+    </div>
+  </section>
+
+  <!-- Section Manifestations -->
+  <section id="manifestations">
+
+    <!-- Conférence 1 -->
+    <div class="evenement" data-categorie="conference">
+      <div class="evenement-header">
+        <div class="evenement-date">
+          <div class="date-jour">15</div>
+          <div class="date-mois">Mai</div>
+          <div class="date-annee">2024</div>
+        </div>
+        <div class="evenement-titre">
+          <h3>Conférence Internationale sur l'Intelligence Artificielle et le Big Data</h3>
+          <p class="evenement-lieu">
+            <i class="fas fa-map-marker-alt"></i> Tunis, Tunisie
+          </p>
+        </div>
+        <div class="evenement-categorie">
+          <span class="categorie-badge conference">Conférence</span>
+        </div>
+      </div>
+
+      <div class="evenement-content">
+        <div class="evenement-galerie">
+          <div class="photo-principale">
+            <img src="img/Conférence IA et Big Data 2024.jpg" alt="Conférence IA et Big Data 2024" class="evenement-img">
+            <div class="photo-caption">Session plénière sur les tendances IA</div>
+          </div>
+          <div class="galerie-miniatures">
+            <img src="img/Atelier machine learning.jpg" alt="Atelier machine learning" class="miniature">
+            <img src="img/Networking session.jpg" alt="Networking session" class="miniature">
+            <img src="img/Présentation projet.jpg" alt="Présentation projet" class="miniature">
+          </div>
+        </div>
+
+        <div class="evenement-details">
+          <div class="detail-section">
+            <h4><i class="fas fa-info-circle"></i> Description</h4>
+            <p>
+              Conférence majeure réunissant chercheurs et professionnels du domaine de l'IA et du Big Data.
+              Présentation des dernières avancées en machine learning, traitement du langage naturel et
+              analyse de données massives.
+            </p>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-bullseye"></i> Objectifs</h4>
+            <ul>
+              <li>Découvrir les nouvelles tendances en intelligence artificielle</li>
+              <li>Rencontrer des experts internationaux</li>
+              <li>Présenter mon projet de fin d'études sur l'analyse prédictive</li>
+              <li>Élargir mon réseau professionnel</li>
+            </ul>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-chalkboard-teacher"></i> Interventions remarquables</h4>
+            <div class="interventions">
+              <div class="intervention">
+                <h5>"L'IA Éthique dans le Traitement des Données"</h5>
+                <p class="intervenant">Dr. Ahmed Ben Salah - Université de Tunis</p>
+              </div>
+              <div class="intervention">
+                <h5>"Big Data Analytics for Business Intelligence"</h5>
+                <p class="intervenant">Prof. Sarah Johnson - MIT</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-graduation-cap"></i> Apprentissages clés</h4>
+            <div class="apprentissages">
+              <span class="apprentissage-tag">Transformers en NLP</span>
+              <span class="apprentissage-tag">Edge Computing</span>
+              <span class="apprentissage-tag">GDPR et données</span>
+              <span class="apprentissage-tag">MLOps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Formation 1 -->
+    <div class="evenement" data-categorie="formation">
+      <div class="evenement-header">
+        <div class="evenement-date">
+          <div class="date-jour">10-12</div>
+          <div class="date-mois">Mars</div>
+          <div class="date-annee">2024</div>
+        </div>
+        <div class="evenement-titre">
+          <h3>Formation Avancée en Data Science avec Python</h3>
+          <p class="evenement-lieu">
+            <i class="fas fa-map-marker-alt"></i> Institut Pasteur, Tunis · Hybride
+          </p>
+        </div>
+        <div class="evenement-categorie">
+          <span class="categorie-badge formation">Formation</span>
+        </div>
+      </div>
+
+      <div class="evenement-content">
+        <div class="evenement-galerie">
+          <div class="photo-principale">
+            <img src="img/Session pratique de data mining.jpg" alt="Formation Data Science" class="evenement-img">
+            <div class="photo-caption">Session pratique de data mining</div>
+          </div>
+        </div>
+
+        <div class="evenement-details">
+          <div class="detail-section">
+            <h4><i class="fas fa-info-circle"></i> Description</h4>
+            <p>
+              Formation intensive de 3 jours couvrant les techniques avancées de data science,
+              du prétraitement des données à la mise en production des modèles. Formation certifiante
+              avec projet pratique.
+            </p>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-bullseye"></i> Contenu de la formation</h4>
+            <ul>
+              <li>Manipulation de données avec Pandas et NumPy</li>
+              <li>Visualisation avec Matplotlib et Seaborn</li>
+              <li>Machine Learning avec Scikit-learn</li>
+              <li>Deep Learning avec TensorFlow</li>
+              <li>Déploiement de modèles avec Flask</li>
+            </ul>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-project-diagram"></i> Projet réalisé</h4>
+            <p>
+              <strong>Système de prédiction de maladies cardiaques :</strong>
+              Développement d'un modèle de classification utilisant des données médicales anonymisées,
+              avec une précision de 92% sur l'ensemble de test.
+            </p>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-award"></i> Certification obtenue</h4>
+            <div class="certification">
+              <i class="fas fa-certificate"></i>
+              <div>
+                <strong>Certificat de Data Scientist Avancé</strong>
+                <p>Délivré par l'Institut Tunisien des Technologies Avancées</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hackathon -->
+    <div class="evenement" data-categorie="hackathon">
+      <div class="evenement-header">
+        <div class="evenement-date">
+          <div class="date-jour">20-22</div>
+          <div class="date-mois">Nov</div>
+          <div class="date-annee">2023</div>
+        </div>
+        <div class="evenement-titre">
+          <h3>Hackathon "Tech for Good" - Édition Santé Numérique</h3>
+          <p class="evenement-lieu">
+            <i class="fas fa-map-marker-alt"></i> Cité des Sciences, Tunis
+          </p>
+        </div>
+        <div class="evenement-categorie">
+          <span class="categorie-badge hackathon">Hackathon</span>
+        </div>
+      </div>
+
+      <div class="evenement-content">
+        <div class="evenement-galerie">
+          <div class="photo-principale">
+            <img src="img/hackathon-sante.jpg" alt="Hackathon Santé Numérique" class="evenement-img">
+            <div class="photo-caption">Équipe gagnante avec notre projet</div>
+          </div>
+          <div class="galerie-miniatures">
+            <img src="img/Brainstorming.jpg" alt="Brainstorming" class="miniature">
+            <img src="img/Développement.jpg" alt="Développement" class="miniature">
+            <img src="img/hackathon3.jpg" alt="Présentation finale" class="miniature">
+          </div>
+        </div>
+
+        <div class="evenement-details">
+          <div class="detail-section">
+            <h4><i class="fas fa-info-circle"></i> Description</h4>
+            <p>
+              Hackathon de 48 heures visant à développer des solutions technologiques innovantes
+              pour améliorer l'accès aux soins de santé en Tunisie. 15 équipes participantes,
+              avec des mentors de grandes entreprises tech.
+            </p>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-users"></i> Notre projet : "MedConnect"</h4>
+            <p>
+              Plateforme web connectant patients et professionnels de santé pour des consultations
+              à distance, avec système de recommandation basé sur l'IA.
+            </p>
+            <div class="projet-technos">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+              <span>TensorFlow.js</span>
+            </div>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-trophy"></i> Résultat</h4>
+            <div class="resultat">
+              <div class="trophee">
+                <i class="fas fa-trophy"></i>
+                <div>
+                  <strong>1ère Place - Prix de l'Innovation</strong>
+                  <p>Récompense : 5000 DT + Incubation de 3 mois</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-lightbulb"></i> Innovations principales</h4>
+            <ul>
+              <li>Système de triage intelligent des urgences</li>
+              <li>Interface accessible pour personnes âgées</li>
+              <li>Intégration avec les dossiers médicaux électroniques</li>
+              <li>Chatbot médical basé sur l'IA</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Atelier -->
+    <div class="evenement" data-categorie="atelier">
+      <div class="evenement-header">
+        <div class="evenement-date">
+          <div class="date-jour">05</div>
+          <div class="date-mois">Oct</div>
+          <div class="date-annee">2023</div>
+        </div>
+        <div class="evenement-titre">
+          <h3>Atelier "Introduction au Cloud Computing avec AWS"</h3>
+          <p class="evenement-lieu">
+            <i class="fas fa-map-marker-alt"></i> IIT Sfax · Présentiel
+          </p>
+        </div>
+        <div class="evenement-categorie">
+          <span class="categorie-badge atelier">Atelier</span>
+        </div>
+      </div>
+
+      <div class="evenement-content">
+        <div class="evenement-galerie">
+          <div class="photo-principale">
+            <img src="img/aws.jpg" alt="Atelier AWS" class="evenement-img">
+            <div class="photo-caption">Démonstration live des services AWS</div>
+          </div>
+        </div>
+
+        <div class="evenement-details">
+          <div class="detail-section">
+            <h4><i class="fas fa-info-circle"></i> Description</h4>
+            <p>
+              Atelier pratique de 6 heures introduisant les concepts fondamentaux du cloud computing
+              et les services principaux d'Amazon Web Services. Animé par un AWS Certified Solutions Architect.
+            </p>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-cogs"></i> Services AWS explorés</h4>
+            <div class="services-grid">
+              <div class="service-item">
+                <i class="fas fa-server"></i>
+                <span>EC2</span>
+              </div>
+              <div class="service-item">
+                <i class="fas fa-database"></i>
+                <span>RDS</span>
+              </div>
+              <div class="service-item">
+                <i class="fas fa-archive"></i>
+                <span>S3</span>
+              </div>
+              <div class="service-item">
+                <i class="fas fa-bolt"></i>
+                <span>Lambda</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-laptop-code"></i> TP réalisé</h4>
+            <p>
+              Déploiement d'une application web simple utilisant EC2 pour le serveur,
+              RDS pour la base de données MySQL, et S3 pour le stockage des fichiers statiques.
+            </p>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-chart-line"></i> Compétences acquises</h4>
+            <div class="competences-list">
+              <span>Architecture cloud</span>
+              <span>Déploiement AWS</span>
+              <span>Gestion des coûts</span>
+              <span>Sécurité cloud</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Conférence 2 -->
+    <div class="evenement" data-categorie="conference">
+      <div class="evenement-header">
+        <div class="evenement-date">
+          <div class="date-jour">18</div>
+          <div class="date-mois">Juin</div>
+          <div class="date-annee">2023</div>
+        </div>
+        <div class="evenement-titre">
+          <h3>Journée Scientifique "Innovation et Entrepreneuriat Technologique"</h3>
+          <p class="evenement-lieu">
+            <i class="fas fa-map-marker-alt"></i> ISIMS Sfax
+          </p>
+        </div>
+        <div class="evenement-categorie">
+          <span class="categorie-badge conference">Conférence</span>
+        </div>
+      </div>
+
+      <div class="evenement-content">
+        <div class="evenement-galerie">
+          <div class="photo-principale">
+            <img src="img/journée Scientifique.jpg" alt="Journée Scientifique" class="evenement-img">
+            <div class="photo-caption">Présentation de mon projet de recherche</div>
+          </div>
+        </div>
+
+        <div class="evenement-details">
+          <div class="detail-section">
+            <h4><i class="fas fa-info-circle"></i> Description</h4>
+            <p>
+              Événement annuel présentant les projets de recherche innovants des étudiants
+              en informatique. Table ronde avec des entrepreneurs tech tunisiens et sessions
+              de pitch de projets.
+            </p>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-presentation"></i> Ma présentation</h4>
+            <div class="presentation">
+              <h5>"Optimisation des Algorithmes de Machine Learning pour le Traitement des Données Massives"</h5>
+              <p>
+                Présentation de mes recherches sur l'optimisation des performances des algorithmes
+                de clustering pour des jeux de données de grande dimension.
+              </p>
+            </div>
+          </div>
+
+          <div class="detail-section">
+            <h4><i class="fas fa-comments"></i> Retours des experts</h4>
+            <blockquote class="expert-feedback">
+              "Travail très prometteur avec une approche méthodologique solide.
+              Les résultats présentés ouvrent des perspectives intéressantes pour
+              l'optimisation des traitements big data."
+              <cite>- Dr. Mohamed Ali, Professeur en Data Science</cite>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Carte des événements -->
+  <section id="carte-evenements">
+    <h2><i class="fas fa-map-marked-alt"></i> Carte de mes participations</h2>
+    <div class="carte-container">
+      <div class="carte-legende">
+        <div class="legende-item">
+          <span class="legende-point conference"></span>
+          <span>Conférences</span>
+        </div>
+        <div class="legende-item">
+          <span class="legende-point formation"></span>
+          <span>Formations</span>
+        </div>
+        <div class="legende-item">
+          <span class="legende-point atelier"></span>
+          <span>Ateliers</span>
+        </div>
+        <div class="legende-item">
+          <span class="legende-point hackathon"></span>
+          <span>Hackathons</span>
+        </div>
+      </div>
+      <div class="carte-villes">
+        <div class="ville">
+          <div class="ville-nom">Tunis</div>
+          <div class="ville-evenements">
+            <span class="event-dot conference"></span>
+            <span class="event-dot hackathon"></span>
+            <span class="event-dot formation"></span>
+          </div>
+          <div class="ville-count">5 événements</div>
+        </div>
+        <div class="ville">
+          <div class="ville-nom">Sfax</div>
+          <div class="ville-evenements">
+            <span class="event-dot conference"></span>
+            <span class="event-dot atelier"></span>
+          </div>
+          <div class="ville-count">3 événements</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bénéfices des participations -->
+  <section id="benefices">
+    <h2><i class="fas fa-star"></i> Ce que ces participations m'ont apporté</h2>
+
+    <div class="benefices-grid">
+
+      <div class="benefice-card">
+        <div class="benefice-icon">
+          <i class="fas fa-network-wired"></i>
+        </div>
+        <h3>Réseau Professionnel</h3>
+        <p>Rencontres avec experts, chercheurs et professionnels du secteur</p>
+        <ul>
+          <li>15+ contacts professionnels</li>
+          <li>3 mentors réguliers</li>
+          <li>Collaborations potentielles</li>
+        </ul>
+      </div>
+
+      <div class="benefice-card">
+        <div class="benefice-icon">
+          <i class="fas fa-brain"></i>
+        </div>
+        <h3>Connaissances Techniques</h3>
+        <p>Acquisition de compétences pointues et actualisation des savoirs</p>
+        <ul>
+          <li>Nouvelles technologies maîtrisées</li>
+          <li>Meilleures pratiques industry</li>
+          <li>Veille technologique</li>
+        </ul>
+      </div>
+
+      <div class="benefice-card">
+        <div class="benefice-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <h3>Développement Personnel</h3>
+        <p>Amélioration des soft skills et confiance en soi</p>
+        <ul>
+          <li>Présentation en public</li>
+          <li>Travail en équipe</li>
+          <li>Résolution créative</li>
+        </ul>
+      </div>
+
+      <div class="benefice-card">
+        <div class="benefice-icon">
+          <i class="fas fa-bullseye"></i>
+        </div>
+        <h3>Opportunités</h3>
+        <p>Ouverture de nouvelles perspectives professionnelles</p>
+        <ul>
+          <li>Projets de recherche</li>
+          <li>Stages et emplois</li>
+          <li>Bourses d'études</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 IMEN Mabrouk. Tous droits réservés.</p>
+</footer>
+
+<script>
+  // Filtrage des événements
+  document.addEventListener('DOMContentLoaded', function() {
+    const filtres = document.querySelectorAll('.filtre-btn');
+    const evenements = document.querySelectorAll('.evenement');
+
+    filtres.forEach(filtre => {
+      filtre.addEventListener('click', function() {
+        // Retirer la classe active de tous les boutons
+        filtres.forEach(btn => btn.classList.remove('active'));
+        // Ajouter la classe active au bouton cliqué
+        this.classList.add('active');
+
+        const categorie = this.getAttribute('data-categorie');
+
+        // Filtrer les événements
+        evenements.forEach(evenement => {
+          if (categorie === 'tous' || evenement.getAttribute('data-categorie') === categorie) {
+            evenement.style.display = 'block';
+            setTimeout(() => {
+              evenement.style.opacity = '1';
+              evenement.style.transform = 'translateY(0)';
+            }, 10);
+          } else {
+            evenement.style.opacity = '0';
+            evenement.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+              evenement.style.display = 'none';
+            }, 300);
+          }
+        });
+      });
+    });
+
+    // Animation des miniatures
+    const miniatures = document.querySelectorAll('.miniature');
+    miniatures.forEach(miniature => {
+      miniature.addEventListener('click', function() {
+        const principale = this.closest('.evenement-galerie').querySelector('.evenement-img');
+        const tempSrc = principale.src;
+        const tempAlt = principale.alt;
+        const tempCaption = this.closest('.evenement-galerie').querySelector('.photo-caption');
+        const tempText = tempCaption.textContent;
+
+        principale.src = this.src;
+        principale.alt = this.alt;
+
+        // Stocker l'original dans data-original
+        if (!principale.hasAttribute('data-original-src')) {
+          principale.setAttribute('data-original-src', tempSrc);
+          principale.setAttribute('data-original-alt', tempAlt);
+          tempCaption.setAttribute('data-original-text', tempText);
+        }
+
+        // Changer la légende (simplifié pour l'exemple)
+        tempCaption.textContent = this.alt || 'Photo de l\'événement';
+
+        // Reset après 5 secondes
+        setTimeout(() => {
+          if (principale.hasAttribute('data-original-src')) {
+            principale.src = principale.getAttribute('data-original-src');
+            principale.alt = principale.getAttribute('data-original-alt');
+            tempCaption.textContent = tempCaption.getAttribute('data-original-text');
+          }
+        }, 5000);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

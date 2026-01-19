@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quizz sur le Big Data et l'Intelligence Artificielle">
+  <title>IMEN Mabrouk - Quizz Big Data & IA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- En-tête et navigation -->
+<header>
+  <div class="header-content">
+    <div class="profile-header">
+      <img src="img/487418884_4002120103381050_4883456869630114747_n.jpg" alt="Photo d'IMEN Mabrouk" class="profile-photo">
+      <div class="header-text">
+        <h1>IMEN Mabrouk</h1>
+        <p class="subtitle">Testez vos connaissances en Big Data & IA</p>
+      </div>
+    </div>
+
+    <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="manifestations.html">Manifestations</a></li>
+        <li><a href="matieres.html">Matières</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quizz.html" class="active">Quizz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="iit.html">Témoignage IIT</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Introduction du Quizz -->
+  <section id="intro-quizz">
+    <div class="quizz-header">
+      <h2><i class="fas fa-brain"></i> Quizz Big Data & Intelligence Artificielle</h2>
+      <p class="quizz-description">
+        Testez vos connaissances sur les technologies émergentes du Big Data et de l'Intelligence Artificielle.
+        Ce quizz contient 12 questions pour évaluer votre maîtrise des concepts fondamentaux.
+      </p>
+      <div class="quizz-info">
+        <div class="info-item">
+          <i class="fas fa-question-circle"></i>
+          <span>12 questions</span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-clock"></i>
+          <span>10-15 minutes</span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Niveau : Intermédiaire</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="quizz-instructions">
+      <h3><i class="fas fa-info-circle"></i> Instructions</h3>
+      <ul>
+        <li>Choisissez une seule réponse par question</li>
+        <li>Cliquez sur "Valider le Quizz" pour obtenir votre score</li>
+        <li>Votre résultat sera affiché avec les corrections</li>
+        <li>Essayez de répondre sans aide externe pour un test honnête</li>
+      </ul>
+      <button id="start-quizz" class="start-btn">
+        <i class="fas fa-play-circle"></i> Commencer le Quizz
+      </button>
+    </div>
+  </section>
+
+  <!-- Formulaire du Quizz -->
+  <section id="quizz-form-section" style="display: none;">
+    <form id="quizz-form">
+
+      <!-- Question 1 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">1</span>
+          <h3 class="question-text">Que signifie l'acronyme "ETL" dans le contexte du Big Data?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q1" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">Extraction, Transformation, Loading</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q1" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">Electronic Transfer Language</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q1" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">Enterprise Technology Layer</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q1" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">Encrypted Transport Link</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">2</span>
+          <h3 class="question-text">Quel est le framework Hadoop le plus utilisé pour le traitement distribué?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q2" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">MapReduce</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q2" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">Spark</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q2" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">Hive</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q2" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">Pig</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">3</span>
+          <h3 class="question-text">Quelle base de données est considérée comme un système NoSQL orienté document?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q3" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">MySQL</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q3" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">PostgreSQL</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q3" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">MongoDB</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q3" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">Oracle</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 4 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">4</span>
+          <h3 class="question-text">Quelle technique d'apprentissage automatique est utilisée pour prédire des valeurs continues?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q4" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">Classification</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q4" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">Régression</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q4" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">Clustering</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q4" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">Association</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 5 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">5</span>
+          <h3 class="question-text">Quel langage de programmation est le plus utilisé en Data Science?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q5" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">Java</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q5" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">Python</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q5" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">C++</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q5" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">JavaScript</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 6 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">6</span>
+          <h3 class="question-text">Qu'est-ce qu'un data warehouse?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q6" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">Un entrepôt physique pour stocker des serveurs</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q6" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">Une base de données optimisée pour l'analyse et le reporting</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q6" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">Un système de sauvegarde de données</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q6" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">Une bibliothèque de données ouvertes</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 7 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">7</span>
+          <h3 class="question-text">Quelle bibliothèque Python est principalement utilisée pour la manipulation de données?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q7" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">TensorFlow</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q7" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">Pandas</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q7" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">Scikit-learn</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q7" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">Keras</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 8 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">8</span>
+          <h3 class="question-text">Qu'est-ce que le machine learning?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q8" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">La programmation manuelle de règles pour résoudre des problèmes</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q8" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">L'apprentissage automatique à partir de données</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q8" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">La maintenance des machines informatiques</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q8" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">Le traitement manuel des données</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 9 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">9</span>
+          <h3 class="question-text">Quel est le rôle d'un pipeline de données?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q9" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">Transporter physiquement des disques durs</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q9" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">Automatiser le flux de traitement des données de la source à la destination</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q9" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">Créer des graphiques de données</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q9" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">Stocker des données temporairement</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 10 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">10</span>
+          <h3 class="question-text">Qu'est-ce que la visualisation de données?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q10" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">La création de tableaux complexes</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q10" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">La représentation graphique des données pour en faciliter la compréhension</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q10" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">L'impression des données sur papier</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q10" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">La sauvegarde visuelle des fichiers</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 11 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">11</span>
+          <h3 class="question-text">Quel outil est populaire pour la création de tableaux de bord interactifs?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q11" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">Microsoft Word</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q11" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">Power BI</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q11" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">Adobe Photoshop</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q11" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">Visual Studio Code</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Question 12 -->
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">12</span>
+          <h3 class="question-text">Qu'est-ce que le deep learning?</h3>
+        </div>
+        <div class="options-container">
+          <label class="option">
+            <input type="radio" name="q12" value="a">
+            <span class="option-letter">A</span>
+            <span class="option-text">L'étude approfondie des manuels techniques</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q12" value="b">
+            <span class="option-letter">B</span>
+            <span class="option-text">Un sous-domaine du machine learning basé sur des réseaux de neurones artificiels</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q12" value="c">
+            <span class="option-letter">C</span>
+            <span class="option-text">La programmation en profondeur</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q12" value="d">
+            <span class="option-letter">D</span>
+            <span class="option-text">L'analyse de données très complexes</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Boutons de contrôle -->
+      <div class="quizz-controls">
+        <button type="button" id="reset-quizz" class="reset-btn">
+          <i class="fas fa-redo"></i> Réinitialiser
+        </button>
+        <button type="button" id="submit-quizz" class="submit-btn">
+          <i class="fas fa-check-circle"></i> Valider le Quizz
+        </button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Résultats du Quizz -->
+  <section id="results-section" style="display: none;">
+    <div class="results-container">
+      <div class="results-header">
+        <h2><i class="fas fa-chart-line"></i> Résultats du Quizz</h2>
+        <div class="score-display">
+          <div class="score-circle">
+            <span class="score-value" id="score-value">0</span>
+            <span class="score-total">/12</span>
+          </div>
+          <div class="score-percentage">
+            <span id="score-percentage">0%</span>
+            <div class="score-bar">
+              <div class="score-progress" id="score-progress"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="score-message" id="score-message">
+          <!-- Message dynamique selon le score -->
+        </div>
+      </div>
+
+      <div class="detailed-results">
+        <h3><i class="fas fa-list-check"></i> Correction détaillée</h3>
+        <div class="corrections-container" id="corrections-container">
+          <!-- Les corrections seront ajoutées ici par JavaScript -->
+        </div>
+      </div>
+
+      <div class="results-actions">
+        <button type="button" id="retry-quizz" class="retry-btn">
+          <i class="fas fa-sync-alt"></i> Recommencer le Quizz
+        </button>
+        <button type="button" id="show-answers" class="answers-btn">
+          <i class="fas fa-eye"></i> Voir toutes les réponses
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Toutes les Réponses -->
+  <section id="all-answers-section" style="display: none;">
+    <div class="all-answers-container">
+      <h2><i class="fas fa-book"></i> Toutes les Réponses Correctes</h2>
+      <div class="answers-list" id="answers-list">
+        <!-- Les réponses seront ajoutées ici -->
+      </div>
+      <button type="button" id="back-to-results" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Retour aux résultats
+      </button>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 IMEN Mabrouk. Tous droits réservés.</p>
+</footer>
+
+<script>
+  // Réponses correctes
+  const correctAnswers = {
+    q1: 'a', // Extraction, Transformation, Loading
+    q2: 'a', // MapReduce
+    q3: 'c', // MongoDB
+    q4: 'b', // Régression
+    q5: 'b', // Python
+    q6: 'b', // Une base de données optimisée pour l'analyse et le reporting
+    q7: 'b', // Pandas
+    q8: 'b', // L'apprentissage automatique à partir de données
+    q9: 'b', // Automatiser le flux de traitement des données de la source à la destination
+    q10: 'b', // La représentation graphique des données pour en faciliter la compréhension
+    q11: 'b', // Power BI
+    q12: 'b'  // Un sous-domaine du machine learning basé sur des réseaux de neurones artificiels
+  };
+
+  // Explications des réponses
+  const answerExplanations = {
+    q1: "ETL signifie Extraction, Transformation, Loading. C'est un processus utilisé en informatique décisionnelle pour extraire des données de sources hétérogènes, les transformer pour les rendre exploitables, puis les charger dans un entrepôt de données.",
+    q2: "MapReduce est le framework de traitement distribué le plus associé à Hadoop. Il permet de traiter de grands volumes de données en parallèle sur un cluster de machines.",
+    q3: "MongoDB est une base de données NoSQL orientée documents qui stocke les données sous forme de documents JSON (BSON).",
+    q4: "La régression est une technique d'apprentissage supervisé utilisée pour prédire des valeurs continues, comme le prix d'une maison ou la température.",
+    q5: "Python est le langage le plus populaire en Data Science grâce à ses bibliothèques spécialisées comme Pandas, NumPy, Scikit-learn et TensorFlow.",
+    q6: "Un data warehouse est une base de données relationnelle optimisée pour l'analyse et le reporting, conçue pour supporter la prise de décision.",
+    q7: "Pandas est la bibliothèque Python la plus utilisée pour la manipulation et l'analyse de données. Elle offre des structures de données efficaces comme les DataFrames.",
+    q8: "Le machine learning est un sous-domaine de l'intelligence artificielle qui permet aux systèmes d'apprendre automatiquement à partir de données sans être explicitement programmés.",
+    q9: "Un pipeline de données automatise le flux de traitement des données depuis leur source jusqu'à leur destination finale, en appliquant diverses transformations.",
+    q10: "La visualisation de données consiste à représenter graphiquement les données pour en faciliter la compréhension, l'analyse et la communication.",
+    q11: "Power BI est un outil de Microsoft populaire pour la création de tableaux de bord interactifs et la visualisation de données business.",
+    q12: "Le deep learning est un sous-domaine du machine learning basé sur des réseaux de neurones artificiels avec plusieurs couches (d'où le terme 'deep')."
+  };
+
+  // Options de texte pour référence
+  const answerOptions = {
+    q1: {
+      a: "Extraction, Transformation, Loading",
+      b: "Electronic Transfer Language",
+      c: "Enterprise Technology Layer",
+      d: "Encrypted Transport Link"
+    },
+    q2: {
+      a: "MapReduce",
+      b: "Spark",
+      c: "Hive",
+      d: "Pig"
+    },
+    q3: {
+      a: "MySQL",
+      b: "PostgreSQL",
+      c: "MongoDB",
+      d: "Oracle"
+    },
+    q4: {
+      a: "Classification",
+      b: "Régression",
+      c: "Clustering",
+      d: "Association"
+    },
+    q5: {
+      a: "Java",
+      b: "Python",
+      c: "C++",
+      d: "JavaScript"
+    },
+    q6: {
+      a: "Un entrepôt physique pour stocker des serveurs",
+      b: "Une base de données optimisée pour l'analyse et le reporting",
+      c: "Un système de sauvegarde de données",
+      d: "Une bibliothèque de données ouvertes"
+    },
+    q7: {
+      a: "TensorFlow",
+      b: "Pandas",
+      c: "Scikit-learn",
+      d: "Keras"
+    },
+    q8: {
+      a: "La programmation manuelle de règles pour résoudre des problèmes",
+      b: "L'apprentissage automatique à partir de données",
+      c: "La maintenance des machines informatiques",
+      d: "Le traitement manuel des données"
+    },
+    q9: {
+      a: "Transporter physiquement des disques durs",
+      b: "Automatiser le flux de traitement des données de la source à la destination",
+      c: "Créer des graphiques de données",
+      d: "Stocker des données temporairement"
+    },
+    q10: {
+      a: "La création de tableaux complexes",
+      b: "La représentation graphique des données pour en faciliter la compréhension",
+      c: "L'impression des données sur papier",
+      d: "La sauvegarde visuelle des fichiers"
+    },
+    q11: {
+      a: "Microsoft Word",
+      b: "Power BI",
+      c: "Adobe Photoshop",
+      d: "Visual Studio Code"
+    },
+    q12: {
+      a: "L'étude approfondie des manuels techniques",
+      b: "Un sous-domaine du machine learning basé sur des réseaux de neurones artificiels",
+      c: "La programmation en profondeur",
+      d: "L'analyse de données très complexes"
+    }
+  };
+
+  // Éléments DOM
+  const introSection = document.getElementById('intro-quizz');
+  const formSection = document.getElementById('quizz-form-section');
+  const resultsSection = document.getElementById('results-section');
+  const allAnswersSection = document.getElementById('all-answers-section');
+  const startButton = document.getElementById('start-quizz');
+  const submitButton = document.getElementById('submit-quizz');
+  const resetButton = document.getElementById('reset-quizz');
+  const retryButton = document.getElementById('retry-quizz');
+  const showAnswersButton = document.getElementById('show-answers');
+  const backButton = document.getElementById('back-to-results');
+
+  // Messages selon le score
+  const scoreMessages = [
+    { min: 0, max: 4, message: "Il y a encore du travail! Continuez à apprendre sur le Big Data et l'IA.", emoji: "📚" },
+    { min: 5, max: 7, message: "Pas mal! Vous avez des bases solides à développer.", emoji: "👍" },
+    { min: 8, max: 10, message: "Très bien! Vous maîtrisez bien les concepts fondamentaux.", emoji: "🎯" },
+    { min: 11, max: 12, message: "Excellent! Vous êtes un expert en Big Data et IA!", emoji: "🏆" }
+  ];
+
+  // Démarrer le quizz
+  startButton.addEventListener('click', function() {
+    introSection.style.display = 'none';
+    formSection.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Réinitialiser le quizz
+  resetButton.addEventListener('click', function() {
+    const form = document.getElementById('quizz-form');
+    form.reset();
+
+    // Réinitialiser les styles des options
+    document.querySelectorAll('.option').forEach(option => {
+      option.classList.remove('correct', 'incorrect', 'selected');
+    });
+  });
+
+  // Soumettre le quizz
+  submitButton.addEventListener('click', function() {
+    let score = 0;
+    const totalQuestions = Object.keys(correctAnswers).length;
+    const correctionsContainer = document.getElementById('corrections-container');
+    correctionsContainer.innerHTML = '';
+
+    // Vérifier chaque question
+    for (let i = 1; i <= totalQuestions; i++) {
+      const questionName = 'q' + i;
+      const selectedOption = document.querySelector(`input[name="${questionName}"]:checked`);
+      const correctAnswer = correctAnswers[questionName];
+
+      // Créer l'élément de correction
+      const correctionElement = document.createElement('div');
+      correctionElement.className = 'correction-item';
+
+      if (selectedOption) {
+        const userAnswer = selectedOption.value;
+        const isCorrect = userAnswer === correctAnswer;
+
+        if (isCorrect) {
+          score++;
+        }
+
+        // Ajouter les classes CSS pour le style
+        const optionElement = selectedOption.closest('.option');
+        if (optionElement) {
+          optionElement.classList.add(isCorrect ? 'correct' : 'incorrect', 'selected');
+
+          // Si incorrect, marquer aussi la bonne réponse
+          if (!isCorrect) {
+            const correctOption = document.querySelector(`input[name="${questionName}"][value="${correctAnswer}"]`);
+            if (correctOption) {
+              correctOption.closest('.option').classList.add('correct');
+            }
+          }
+        }
+
+        // Contenu de la correction
+        correctionElement.innerHTML = `
+          <div class="correction-header ${isCorrect ? 'correct' : 'incorrect'}">
+            <span class="correction-number">Question ${i}</span>
+            <span class="correction-status">${isCorrect ? '✅ Correct' : '❌ Incorrect'}</span>
+          </div>
+          <div class="correction-details">
+            <p><strong>Votre réponse:</strong> ${answerOptions[questionName][userAnswer]}</p>
+            ${!isCorrect ? `<p><strong>Réponse correcte:</strong> ${answerOptions[questionName][correctAnswer]}</p>` : ''}
+            <p class="explanation"><strong>Explication:</strong> ${answerExplanations[questionName]}</p>
+          </div>
+        `;
+
+      } else {
+        // Si aucune réponse n'a été sélectionnée
+        correctionElement.innerHTML = `
+          <div class="correction-header unanswered">
+            <span class="correction-number">Question ${i}</span>
+            <span class="correction-status">⚠️ Non répondue</span>
+          </div>
+          <div class="correction-details">
+            <p><strong>Réponse correcte:</strong> ${answerOptions[questionName][correctAnswer]}</p>
+            <p class="explanation"><strong>Explication:</strong> ${answerExplanations[questionName]}</p>
+          </div>
+        `;
+      }
+
+      correctionsContainer.appendChild(correctionElement);
+    }
+
+    // Calculer le pourcentage
+    const percentage = Math.round((score / totalQuestions) * 100);
+
+    // Mettre à jour l'affichage du score
+    document.getElementById('score-value').textContent = score;
+    document.getElementById('score-percentage').textContent = percentage + '%';
+    document.getElementById('score-progress').style.width = percentage + '%';
+
+    // Afficher le message approprié
+    const scoreMessage = document.getElementById('score-message');
+    const message = scoreMessages.find(m => score >= m.min && score <= m.max);
+    scoreMessage.innerHTML = `
+      <div class="message-content">
+        <span class="message-emoji">${message.emoji}</span>
+        <p>${message.message}</p>
+      </div>
+    `;
+
+    // Afficher la section des résultats
+    formSection.style.display = 'none';
+    resultsSection.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Recommencer le quizz
+  retryButton.addEventListener('click', function() {
+    // Réinitialiser le formulaire
+    const form = document.getElementById('quizz-form');
+    form.reset();
+
+    // Réinitialiser les styles
+    document.querySelectorAll('.option').forEach(option => {
+      option.classList.remove('correct', 'incorrect', 'selected');
+    });
+
+    // Retourner au formulaire
+    resultsSection.style.display = 'none';
+    formSection.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Voir toutes les réponses
+  showAnswersButton.addEventListener('click', function() {
+    const answersList = document.getElementById('answers-list');
+    answersList.innerHTML = '';
+
+    // Générer la liste de toutes les réponses
+    Object.keys(correctAnswers).forEach((questionKey, index) => {
+      const questionNum = index + 1;
+      const correctAnswer = correctAnswers[questionKey];
+      const answerText = answerOptions[questionKey][correctAnswer];
+
+      const answerItem = document.createElement('div');
+      answerItem.className = 'answer-item';
+      answerItem.innerHTML = `
+        <div class="answer-number">${questionNum}</div>
+        <div class="answer-content">
+          <h4>Question ${questionNum}</h4>
+          <p><strong>Réponse correcte:</strong> ${answerText}</p>
+          <p class="answer-explanation">${answerExplanations[questionKey]}</p>
+        </div>
+      `;
+
+      answersList.appendChild(answerItem);
+    });
+
+    // Afficher la section
+    resultsSection.style.display = 'none';
+    allAnswersSection.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Retour aux résultats
+  backButton.addEventListener('click', function() {
+    allAnswersSection.style.display = 'none';
+    resultsSection.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Animation de sélection des options
+  document.addEventListener('DOMContentLoaded', function() {
+    const options = document.querySelectorAll('.option');
+
+    options.forEach(option => {
+      const radio = option.querySelector('input[type="radio"]');
+
+      option.addEventListener('click', function() {
+        // Retirer la classe selected de toutes les options de cette question
+        const questionName = radio.name;
+        document.querySelectorAll(`input[name="${questionName}"]`).forEach(r => {
+          r.closest('.option').classList.remove('selected');
+        });
+
+        // Ajouter la classe selected à l'option cliquée
+        option.classList.add('selected');
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
